@@ -66,12 +66,13 @@ All three form factors implement a unified Python `Protocol` (`CellGeometrySolve
 - **Outer Envelope vs. Internal Stack**:
   - Pouch laminate foil thickness $t_{\text{pouch}}$ (default $150\;\mu\text{m}$ PET-Al-PP per side, density $\approx 1.8\text{--}2.0\;\text{g/cm}^3$), side/top seal flange margins, tab extensions, and stack packing factor $\eta_{\text{pack}}$ (BatPaC 6.0 default: `0.97` = 97% stack packing efficiency).
   - **Geometry-Constrained Mode**: Given outer $(L_{\text{out}}, W_{\text{out}}, T_{\text{out}})$, subtract housing/flange allowances to get positive sheet $(L_{\text{pos}}, W_{\text{pos}})$ and internal stack thickness $T_{\text{stack}}$, then solve integer double-sided cathode sheet count:
-    $$N_{\text{cat}} = \left\lfloor \frac{\eta_{\text{pack}} \cdot T_{\text{stack}} - (t_{\text{coat,neg}} + t_{\text{Cu}} + t_{\text{sep}})}{t_{\text{unit}}} \right\rfloor, \qquad N_{\text{an}} = N_{\text{cat}} + 1$$
-    (Using outer single-sided anodes — or optionally all double-sided anodes — configurable!)
+    $$N_{\text{cat}} = \left\lfloor \frac{\eta_{\text{pack}} \cdot T_{\text{stack}} - (t_{\text{an,outer}} + t_{\text{sep}})}{t_{\text{unit}}} \right\rfloor, \qquad N_{\text{an}} = N_{\text{cat}} + 1$$
+    By default, the $N_{\text{an}}$ anode sheets are **all double-sided coated** (`outer_anodes_double_sided = True`): the 2 outermost anode faces do **not** face a cathode (zero contribution to cell capacity/energy), **but they ARE included in anode mass, volume, pore electrolyte, and BoM/cost** as inactive/excess material. (An optional toggle sets outer anodes to single-side coated if needed.)
   - **Target-Capacity Mode**: Given $Q_{\text{target}}$ (Ah) and $(L_{\text{pos}}, W_{\text{pos}})$, solve $N_{\text{cat}} = \lceil Q_{\text{target}} \cdot 1000 / (2 \cdot L_{\text{pos}} W_{\text{pos}} \cdot Q''_{\text{pos}}) \rceil$ and compute resulting $T_{\text{out}}$.
-- **Total Active Areas**:
-  $$A_{\text{pos,coated}} = 2 N_{\text{cat}} (L_{\text{pos}} W_{\text{pos}}), \qquad A_{\text{neg,coated}} = 2 N_{\text{cat}} (L_{\text{neg}} W_{\text{neg}})$$
-  (Note: BatPaC 6.0 counts active coated faces; uncoated foil tab area is tracked separately for foil mass & BoM!)
+- **Total Active vs. Coated Areas**:
+  $$A_{\text{pos,active}} = A_{\text{pos,coated}} = 2 N_{\text{cat}} (L_{\text{pos}} W_{\text{pos}})$$
+  $$A_{\text{neg,active}} = 2 N_{\text{cat}} (L_{\text{neg}} W_{\text{neg}}), \qquad A_{\text{neg,coated}} = \begin{cases} 2 (N_{\text{cat}} + 1)(L_{\text{neg}} W_{\text{neg}}) & \text{if outer double-sided (default)} \\ 2 N_{\text{cat}} (L_{\text{neg}} W_{\text{neg}}) & \text{if outer single-sided} \end{cases}$$
+  (Cell capacity/energy uses $A_{\text{pos,active}}$; mass, volume, electrolyte wetting, and BoM/cost use $A_{\text{neg,coated}}$ so the 2 inactive outer anode coatings are accurately penalized!)
 
 #### 2. Prismatic Hard-Can Cell (Stacked or Flat-Wound)
 - Rigid aluminum can wall thickness $t_{\text{wall}}$ (default $0.5\text{--}0.8\;\text{mm}$), base $t_{\text{base}}$, top lid + terminal/vent headspace $H_{\text{head}}$ (default $6\text{--}10\;\text{mm}$), internal insulating wrap/clearance $\delta_{\text{ins}}$.
@@ -96,7 +97,9 @@ All three form factors implement a unified Python `Protocol` (`CellGeometrySolve
   *(Future SSB note: if $\varepsilon_e = 0$ and separator is a dense solid electrolyte with $\varepsilon_{\text{sep}} = 0$, $V_{\text{pore}} = 0 \implies m_{\text{el}} = 0$ automatically!)*
 - **Cell Capacity, Energy & Practical Densities**:
   $$Q_{\text{cell}}\;[\text{Ah}] = \frac{A_{\text{pos,coated}} \cdot Q''_{\text{pos}}}{1000}, \qquad E_{\text{cell}}\;[\text{Wh}] = Q_{\text{cell}} \cdot U_{\text{avg}}$$
-  where $U_{\text{avg}}$ is the **integral average OCV (10%–90% SOC)** from BatPaC 6.0 (`3.7634 V` for NMC811-G) or user-supplied nominal voltage.
+  where $U_{\text{avg}}$ comes from a pluggable **`VoltageProfile` strategy**:
+  - **v1 (Default)**: BatPaC 6.0's **integral average OCV (10%–90% SOC)** (`3.7634 V` for NMC811-G) or user-supplied nominal voltage / full-cell OCV curve.
+  - **Future Extension**: Half-cell OCV reconstruction from cathode and anode curves: $U_{\text{cell}}(x) = U_{\text{pos}}(x_{\text{pos}}(x)) - U_{\text{neg}}(x_{\text{neg}}(x))$, integrated across SOC for total discharge energy $E_{\text{cell}} = \int_{0}^{Q_{\text{cell}}} U_{\text{cell}}(q)\,dq$.
   $$E_m = \frac{E_{\text{cell}}}{m_{\text{cell,total}}}\;\left[\frac{\text{Wh}}{\text{kg}}\right], \qquad E_V = \frac{E_{\text{cell}}}{V_{\text{cell,out}}}\;\left[\frac{\text{Wh}}{\text{L}}\right]$$
 
 ---
@@ -140,11 +143,13 @@ Using BatPaC 6.0's exact financial rates (`Cost Input` R90–R121):
 
 ---
 
-## Phase 0 Domain Audit Checklist (For Your Review!)
+## Phase 0 Domain Audit — Signed Off Decisions
 
-Before we write Phase 1 code, please review this spec with your battery-engineering eye and let me know if you want any adjustments to these modeling choices:
-
-1. **Electrode Balancing & First-Cycle Loss (ICE)**: BatPaC 6.0 defines `N/P ratio after formation` (default `1.05`) directly as $Q''_{\text{neg}} / Q''_{\text{pos}}$ using reversible post-formation specific capacities (e.g., $213.6\;\text{mAh/g}$ NMC811 and $360.4\;\text{mAh/g}$ Graphite). Should we keep BatPaC's direct post-formation convention as the default and optionally expose a first-cycle coulombic efficiency (`ice`) field for Si-heavy anodes where irreversible Li loss matters?
-2. **Pouch Outer Anodes**: In stacked pouch cells, do you prefer BatPaC's convention (outer two anode faces are single-side coated, so $N_{\text{an}} = N_{\text{cat}} + 1$ with total active cathode faces $= 2 N_{\text{cat}}$) as the default?
-3. **Volumetric Energy Density Basis**: BatPaC 6.0 computes cell Wh/L using the **expanded (100% SOC)** cell thickness (`12.14 mm` vs `11.89 mm` unexpanded in our NMC811 golden master). Should BatCraft report **both** BOL unexpanded Wh/L and expanded (100% SOC) Wh/L, using expanded Wh/L as the primary BatPaC-comparable metric?
-4. **Form-Factor Cost Adjustments**: BatPaC 6.0's baseline process steps are calibrated for stacked pouch cells. For **cylindrical** and **prismatic** cells in Phase 2, we'll keep the exact BatPaC 6.0 process-step structure while swapping in format-appropriate can/lid hardware costs and optional winding vs. stacking process multipliers (clearly labeled as editable catalog parameters). Does that match how you'd expect an engineering tool to handle cylindrical/prismatic cost?
+All 4 checklist items are now locked in:
+1. **Electrode Balancing & First-Cycle Loss (ICE)**: **Approved** — keep BatPaC 6.0's post-formation N/P ratio (`1.05` default) as the baseline, and expose an optional `ice` (first-cycle coulombic efficiency) parameter for Si-heavy anodes.
+2. **Pouch Outer Anodes**: **Corrected & Locked In** — the 2 outermost anode faces are **inactive** (do not contribute to capacity/energy), **but their coating mass, volume, pore electrolyte, and cost ARE counted** as inactive/excess material (`outer_anodes_double_sided = True` default).
+3. **Volumetric Energy Density Basis**: **Approved** — report **both** BOL unexpanded Wh/L and expanded (100% SOC) Wh/L, using expanded Wh/L as the primary BatPaC-comparable metric.
+4. **Form-Factor Cost Adjustments**: **Approved** — keep the BatPaC 6.0 process-step structure with format-appropriate can/lid hardware costs and editable winding vs. stacking process multipliers.
+5. **Future Extensions Planned**:
+   - **Half-cell OCV/SOC reconstruction** via a pluggable `VoltageProfile` strategy.
+   - **Optimization & Parametric Sweep Engine** (`batcraft.domain.optimization`) for 1–2 parameter target optimization (energy density or cost) and up to 3-parameter sweeps.
