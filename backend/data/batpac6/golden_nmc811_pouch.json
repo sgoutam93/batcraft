@@ -1,0 +1,53 @@
+{
+  "source": "BatPaC 6.0 (2026-04-02) - Default Battery 1: EV NMC811-G (Energy)",
+  "chemistry_system_id": "NMC811-G (Energy)",
+  "form_factor": "pouch",
+  "plant_scale_gwh_yr": 19.999999999999993,
+  "accepted_cells_per_year": 80000000.0,
+  "cell_metrics": {
+    "average_ocv_v": 3.7634256205272822,
+    "nominal_operating_voltage_v": 3.7219903161065977,
+    "capacity_ah": 67.16836390415796,
+    "total_energy_kwh": 0.24999999999999986,
+    "length_mm": 388.29142089335573,
+    "width_mm": 70.63092878223466,
+    "thickness_expanded_mm": 12.140323742576001,
+    "thickness_unexpanded_mm": 11.891634070603788,
+    "cell_expansion_fraction": 0.020912994000292784,
+    "volume_l": 0.33295303683224325,
+    "mass_kg": 0.7142420229276649,
+    "volumetric_energy_density_wh_per_l": 750.8566444641295,
+    "gravimetric_energy_density_wh_per_kg": 350.0214100750534,
+    "pos_coating_thickness_um": 92.49636868254473,
+    "neg_coating_thickness_um": 109.34875430305651,
+    "pos_areal_capacity_mah_per_cm2": 6.053896081622466,
+    "neg_areal_capacity_mah_per_cm2": 6.356590885703588,
+    "pos_mass_loading_mg_per_cm2": 29.523135541620164,
+    "neg_mass_loading_mg_per_cm2": 17.99755058354546,
+    "pos_area_cm2": 11095.063905714847,
+    "neg_area_cm2": 11496.699693186274,
+    "bicell_layers_approx": 24.990680027347857,
+    "neg_overhang_mm": 2.0,
+    "sep_width_overhang_mm": 2.0,
+    "sep_length_overhang_mm": 4.0
+  },
+  "yield_adjusted_materials_per_accepted_cell": {
+    "pos_active_g": 351.7631103642293,
+    "pos_carbon_g": 7.328398132588111,
+    "pos_binder_g": 7.328398132588111,
+    "pos_solvent_nmp_g": 117.25437012140978,
+    "neg_active_g": 226.82944861179325,
+    "neg_carbon_g": 0.0,
+    "neg_binder_g": 4.6291724206488425,
+    "neg_solvent_water_g": 185.1668968259537,
+    "pos_foil_m2": 0.6902447156700822,
+    "neg_foil_m2": 0.7415387363704571,
+    "separator_m2": 1.2296975052029067,
+    "electrolyte_l": 0.07783250810881007
+  },
+  "cell_cost": {
+    "usd_per_cell": 20.688219320481892,
+    "usd_per_kwh": 82.75287728192761,
+    "usd_per_kwh_useable": 91.94764142436402
+  }
+}

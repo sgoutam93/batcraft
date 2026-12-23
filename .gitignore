@@ -1,0 +1,36 @@
+# Local ANL BatPaC reference workbooks & PDFs (large binaries — never push to Git)
+BatPac-Shared/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+htmlcov/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Frontend (Phase 5+)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/

@@ -1,0 +1,2758 @@
+{
+  "source": "BatPaC 6.0 (2026-04-02) - Chem",
+  "couple_count": 43,
+  "couples": [
+    {
+      "system_id": "DRX-G* (Energy)",
+      "batpac_id": 1.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "DRX",
+        "specific_capacity_mah_per_g": 276.0,
+        "active_wt_pct": 90.0,
+        "carbon_wt_pct": 5.0,
+        "binder_wt_pct": 5.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.0,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 0.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.5,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.365,
+          "10": 2.68842354743338,
+          "20": 2.899859372543207,
+          "30": 3.035121416346387,
+          "40": 3.1264864114496658,
+          "50": 3.207554155893951,
+          "60": 3.30433221583114,
+          "70": 3.429218488591211,
+          "80": 3.615317455083219,
+          "90": 3.8954653965278094,
+          "100": 4.299999999999996
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LCO-G (Power)",
+      "batpac_id": 2.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LCO",
+        "specific_capacity_mah_per_g": 163.5,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.85,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 1.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.4926484330943897,
+          "20": 3.5875510013228014,
+          "30": 3.630648998533441,
+          "40": 3.685893926546948,
+          "50": 3.7694981629360083,
+          "60": 3.878951387549294,
+          "70": 3.9953320161556882,
+          "80": 4.121127913821186,
+          "90": 4.2651812876344986,
+          "100": 4.4
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LCO-G (Energy)",
+      "batpac_id": 3.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LCO",
+        "specific_capacity_mah_per_g": 163.5,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.85,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 1.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.4926484330943897,
+          "20": 3.5875510013228014,
+          "30": 3.630648998533441,
+          "40": 3.685893926546948,
+          "50": 3.7694981629360083,
+          "60": 3.878951387549294,
+          "70": 3.9953320161556882,
+          "80": 4.121127913821186,
+          "90": 4.2651812876344986,
+          "100": 4.4
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LCO-LM* (Energy)",
+      "batpac_id": 4.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "LCO",
+        "specific_capacity_mah_per_g": 163.5,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.85,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 1.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "Lithium Metal",
+        "np_ratio_after_formation": 1.0,
+        "specific_capacity_mah_per_g": 3850.0,
+        "active_wt_pct": 99.9999,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 0.0001,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 0.534,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 1e-06,
+        "porosity_pct": 1e-06,
+        "foil_material": "Copper",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 4.0,
+        "ocv_curve_v": {
+          "0": 3.2,
+          "10": 3.6825096736472664,
+          "20": 3.7325141056722275,
+          "30": 3.745101986544194,
+          "40": 3.7918356359553504,
+          "50": 3.8704265041379204,
+          "60": 3.96297995761227,
+          "70": 4.064329243465118,
+          "80": 4.184983438372308,
+          "90": 4.326574570531507,
+          "100": 4.45
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LFP-G (Power)",
+      "batpac_id": 5.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LFP",
+        "specific_capacity_mah_per_g": 156.7,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.45,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -6.5,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.5,
+          "10": 3.225645296743333,
+          "20": 3.281687675638445,
+          "30": 3.314694311998552,
+          "40": 3.321575464592408,
+          "50": 3.3246573377885946,
+          "60": 3.3362120423296284,
+          "70": 3.3538708920960913,
+          "80": 3.358931291484895,
+          "90": 3.363465019989734,
+          "100": 3.8000000000000043
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LFP-G (Energy)",
+      "batpac_id": 6.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LFP",
+        "specific_capacity_mah_per_g": 156.7,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.45,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -6.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.5,
+          "10": 3.225645296743333,
+          "20": 3.281687675638445,
+          "30": 3.314694311998552,
+          "40": 3.321575464592408,
+          "50": 3.3246573377885946,
+          "60": 3.3362120423296284,
+          "70": 3.3538708920960913,
+          "80": 3.358931291484895,
+          "90": 3.363465019989734,
+          "100": 3.8000000000000043
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LMFP80-G* (Power)",
+      "batpac_id": 7.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "LMFP80",
+        "specific_capacity_mah_per_g": 150.0,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.45,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -6.5,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.5,
+          "10": 3.3268543561933566,
+          "20": 3.508712057463216,
+          "30": 3.8793701615003986,
+          "40": 3.973602459191632,
+          "50": 3.9893532885950798,
+          "60": 4.008264211504782,
+          "70": 4.028927746948612,
+          "80": 4.037348308531375,
+          "90": 4.051061598153491,
+          "100": 4.149996310317226
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LMFP80-G* (Energy)",
+      "batpac_id": 8.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "LMFP80",
+        "specific_capacity_mah_per_g": 150.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.45,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -6.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.5,
+          "10": 3.3268543561933566,
+          "20": 3.508712057463216,
+          "30": 3.8793701615003986,
+          "40": 3.973602459191632,
+          "50": 3.9893532885950798,
+          "60": 4.008264211504782,
+          "70": 4.028927746948612,
+          "80": 4.037348308531375,
+          "90": 4.051061598153491,
+          "100": 4.149996310317226
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LMO-G (Power)",
+      "batpac_id": 9.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LMO",
+        "specific_capacity_mah_per_g": 118.6,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.23,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.2,
+          "10": 3.752275899929005,
+          "20": 3.823762343801964,
+          "30": 3.8682774817524903,
+          "40": 3.894570807369251,
+          "50": 3.9556693041665034,
+          "60": 4.008905302807332,
+          "70": 4.035381727172946,
+          "80": 4.043563245329139,
+          "90": 4.054373102840673,
+          "100": 4.2500000000000036
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LMO-G (Energy)",
+      "batpac_id": 10.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LMO",
+        "specific_capacity_mah_per_g": 118.6,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.23,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.2,
+          "10": 3.752275899929005,
+          "20": 3.823762343801964,
+          "30": 3.8682774817524903,
+          "40": 3.894570807369251,
+          "50": 3.9556693041665034,
+          "60": 4.008905302807332,
+          "70": 4.035381727172946,
+          "80": 4.043563245329139,
+          "90": 4.054373102840673,
+          "100": 4.2500000000000036
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LMR-G* (Energy)",
+      "batpac_id": 11.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "LMR",
+        "specific_capacity_mah_per_g": 220.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.027,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -1.0,
+        "porosity_pct": 30.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.3,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.75,
+          "10": 2.978625535482121,
+          "20": 3.13452433262758,
+          "30": 3.298887655958474,
+          "40": 3.466586350220117,
+          "50": 3.5857158215255773,
+          "60": 3.67173656804298,
+          "70": 3.7941894821024102,
+          "80": 3.9570221368901706,
+          "90": 4.181063001763385,
+          "100": 4.399999894142708
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LNMO-G* (Power)",
+      "batpac_id": 12.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "LNMO",
+        "specific_capacity_mah_per_g": 134.2,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.94,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.3,
+          "10": 4.365589929178083,
+          "20": 4.470279925745614,
+          "30": 4.510541359243903,
+          "40": 4.522825028354441,
+          "50": 4.543851697679259,
+          "60": 4.573747021834863,
+          "70": 4.609114962123475,
+          "80": 4.631514499344465,
+          "90": 4.640455934831393,
+          "100": 4.799998671955832
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LNMO-G* (Energy)",
+      "batpac_id": 13.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "LNMO",
+        "specific_capacity_mah_per_g": 134.2,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.94,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.3,
+          "10": 4.365589929178083,
+          "20": 4.470279925745614,
+          "30": 4.510541359243903,
+          "40": 4.522825028354441,
+          "50": 4.543851697679259,
+          "60": 4.573747021834863,
+          "70": 4.609114962123475,
+          "80": 4.631514499344465,
+          "90": 4.640455934831393,
+          "100": 4.799998671955832
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LNMO-LM* (Energy)",
+      "batpac_id": 14.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "LNMO",
+        "specific_capacity_mah_per_g": 134.2,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.94,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "Lithium Metal",
+        "np_ratio_after_formation": 1.0,
+        "specific_capacity_mah_per_g": 3850.0,
+        "active_wt_pct": 99.9999,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 0.0001,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 0.534,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 1e-06,
+        "porosity_pct": 1e-06,
+        "foil_material": "Copper",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 4.0,
+        "ocv_curve_v": {
+          "0": 3.5,
+          "10": 4.553952203432898,
+          "20": 4.619905846052282,
+          "30": 4.627358767110909,
+          "40": 4.632858643581668,
+          "50": 4.649810314349733,
+          "60": 4.66910895574892,
+          "70": 4.68634303031504,
+          "80": 4.704028443839365,
+          "90": 4.711703704,
+          "100": 4.85
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LNO-G (Power)",
+      "batpac_id": 15.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LNO",
+        "specific_capacity_mah_per_g": 240.06372391186724,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.8,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.5,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.412183649818585,
+          "20": 3.5058837538424905,
+          "30": 3.5858706298976695,
+          "40": 3.6572920364177133,
+          "50": 3.733849083970326,
+          "60": 3.845197398282112,
+          "70": 3.939532187863308,
+          "80": 4.057347326154193,
+          "90": 4.109769769835198,
+          "100": 4.250000000000063
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LNO-G (Energy)",
+      "batpac_id": 16.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LNO",
+        "specific_capacity_mah_per_g": 240.06372391186724,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.8,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.412183649818585,
+          "20": 3.5058837538424905,
+          "30": 3.5858706298976695,
+          "40": 3.6572920364177133,
+          "50": 3.733849083970326,
+          "60": 3.845197398282112,
+          "70": 3.939532187863308,
+          "80": 4.057347326154193,
+          "90": 4.109769769835198,
+          "100": 4.250000000000063
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LNO-LM* (Energy)",
+      "batpac_id": 17.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "LNO",
+        "specific_capacity_mah_per_g": 240.06372391186724,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.8,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "Lithium Metal",
+        "np_ratio_after_formation": 1.0,
+        "specific_capacity_mah_per_g": 3850.0,
+        "active_wt_pct": 99.9999,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 0.0001,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 0.534,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 1e-06,
+        "porosity_pct": 1e-06,
+        "foil_material": "Copper",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 4.0,
+        "ocv_curve_v": {
+          "0": 3.2,
+          "10": 3.608793672592573,
+          "20": 3.6492013829604,
+          "30": 3.699851502197495,
+          "40": 3.7659469045044514,
+          "50": 3.8387050933643194,
+          "60": 3.9343206216718496,
+          "70": 4.015310913537537,
+          "80": 4.131005982661443,
+          "90": 4.180632842775155,
+          "100": 4.3
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NCA80-G (Power)",
+      "batpac_id": 18.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NCA80",
+        "specific_capacity_mah_per_g": 202.0,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.78,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.453166233972439,
+          "20": 3.5323172915742953,
+          "30": 3.597201386128198,
+          "40": 3.643075955638631,
+          "50": 3.6985132490144874,
+          "60": 3.7768064293356525,
+          "70": 3.883812990923105,
+          "80": 3.9732134865351125,
+          "90": 4.08646165072944,
+          "100": 4.2499999999999964
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NCA80-G (Energy)",
+      "batpac_id": 19.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NCA80",
+        "specific_capacity_mah_per_g": 202.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.78,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.453166233972439,
+          "20": 3.5323172915742953,
+          "30": 3.597201386128198,
+          "40": 3.643075955638631,
+          "50": 3.6985132490144874,
+          "60": 3.7768064293356525,
+          "70": 3.883812990923105,
+          "80": 3.9732134865351125,
+          "90": 4.08646165072944,
+          "100": 4.2499999999999964
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NCA90-G (Power)",
+      "batpac_id": 20.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NCA90",
+        "specific_capacity_mah_per_g": 220.0,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.78,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.4146620360468916,
+          "20": 3.499740852332794,
+          "30": 3.5696439993672064,
+          "40": 3.6432517192232377,
+          "50": 3.7116847454080837,
+          "60": 3.8157855859333365,
+          "70": 3.914709693849572,
+          "80": 4.022276378423394,
+          "90": 4.112961441680952,
+          "100": 4.2499999999999964
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NCA90-G (Energy)",
+      "batpac_id": 21.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NCA90",
+        "specific_capacity_mah_per_g": 220.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.78,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.4146620360468916,
+          "20": 3.499740852332794,
+          "30": 3.5696439993672064,
+          "40": 3.6432517192232377,
+          "50": 3.7116847454080837,
+          "60": 3.8157855859333365,
+          "70": 3.914709693849572,
+          "80": 4.022276378423394,
+          "90": 4.112961441680952,
+          "100": 4.2499999999999964
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NCA90-LM* (Energy)",
+      "batpac_id": 22.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "NCA90",
+        "specific_capacity_mah_per_g": 220.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.78,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "Lithium Metal",
+        "np_ratio_after_formation": 1.0,
+        "specific_capacity_mah_per_g": 3850.0,
+        "active_wt_pct": 99.9999,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 0.0001,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 0.534,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 1e-06,
+        "porosity_pct": 1e-06,
+        "foil_material": "Copper",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 4.0,
+        "ocv_curve_v": {
+          "0": 3.2,
+          "10": 3.6109203021521457,
+          "20": 3.6443030339863984,
+          "30": 3.6832095956377793,
+          "40": 3.751356974734896,
+          "50": 3.815846046907743,
+          "60": 3.9044443586888717,
+          "70": 3.989881676546354,
+          "80": 4.094665923803917,
+          "90": 4.183696954817569,
+          "100": 4.3
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC333-G (Power)",
+      "batpac_id": 23.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC333",
+        "specific_capacity_mah_per_g": 171.3,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -1.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.518363220002204,
+          "20": 3.5977412219241467,
+          "30": 3.6525203387771588,
+          "40": 3.680495440167742,
+          "50": 3.7139048313132266,
+          "60": 3.775281716577602,
+          "70": 3.87760999206142,
+          "80": 3.9951769742237824,
+          "90": 4.116964932520542,
+          "100": 4.24999996351175
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC333-G (Energy)",
+      "batpac_id": 24.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC333",
+        "specific_capacity_mah_per_g": 171.3,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -1.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.518363220002204,
+          "20": 3.5977412219241467,
+          "30": 3.6525203387771588,
+          "40": 3.680495440167742,
+          "50": 3.7139048313132266,
+          "60": 3.775281716577602,
+          "70": 3.87760999206142,
+          "80": 3.9951769742237824,
+          "90": 4.116964932520542,
+          "100": 4.24999996351175
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC532-G (Power)",
+      "batpac_id": 25.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC532",
+        "specific_capacity_mah_per_g": 187.1,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -1.5,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.5361555825881736,
+          "20": 3.603198147181825,
+          "30": 3.649303804893002,
+          "40": 3.673049134348928,
+          "50": 3.704664067002761,
+          "60": 3.7642462292684384,
+          "70": 3.8869557643111525,
+          "80": 4.004894167867513,
+          "90": 4.131055418411413,
+          "100": 4.249999999999998
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC532-G (Energy)",
+      "batpac_id": 26.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC532",
+        "specific_capacity_mah_per_g": 187.1,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -1.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.5361555825881736,
+          "20": 3.603198147181825,
+          "30": 3.649303804893002,
+          "40": 3.673049134348928,
+          "50": 3.704664067002761,
+          "60": 3.7642462292684384,
+          "70": 3.8869557643111525,
+          "80": 4.004894167867513,
+          "90": 4.131055418411413,
+          "100": 4.249999999999998
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC622-G (Power)",
+      "batpac_id": 27.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC622",
+        "specific_capacity_mah_per_g": 190.9,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -2.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.5263084327695378,
+          "20": 3.5899365933149467,
+          "30": 3.639433409422962,
+          "40": 3.6639157649068865,
+          "50": 3.705414370200875,
+          "60": 3.772075800545077,
+          "70": 3.8801764452196483,
+          "80": 3.9930344326192935,
+          "90": 4.116726437013494,
+          "100": 4.249999999999998
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC622-G (Energy)",
+      "batpac_id": 28.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC622",
+        "specific_capacity_mah_per_g": 190.9,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -2.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.5263084327695378,
+          "20": 3.5899365933149467,
+          "30": 3.639433409422962,
+          "40": 3.6639157649068865,
+          "50": 3.705414370200875,
+          "60": 3.772075800545077,
+          "70": 3.8801764452196483,
+          "80": 3.9930344326192935,
+          "90": 4.116726437013494,
+          "100": 4.249999999999998
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC811-G (Power)",
+      "batpac_id": 29.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC811",
+        "specific_capacity_mah_per_g": 213.6,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -5.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.4793357075413334,
+          "20": 3.5561368512112796,
+          "30": 3.617431761667889,
+          "40": 3.65786502611445,
+          "50": 3.713204884630727,
+          "60": 3.809466809608231,
+          "70": 3.9163828826367406,
+          "80": 4.03171936847547,
+          "90": 4.1310590522056065,
+          "100": 4.249999999999999
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC811-G (Energy)",
+      "batpac_id": 30.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC811",
+        "specific_capacity_mah_per_g": 213.6,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -5.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.4793357075413334,
+          "20": 3.5561368512112796,
+          "30": 3.617431761667889,
+          "40": 3.65786502611445,
+          "50": 3.713204884630727,
+          "60": 3.809466809608231,
+          "70": 3.9163828826367406,
+          "80": 4.03171936847547,
+          "90": 4.1310590522056065,
+          "100": 4.249999999999999
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC811-LM* (Energy)",
+      "batpac_id": 31.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "NMC811",
+        "specific_capacity_mah_per_g": 213.6,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -5.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "Lithium Metal",
+        "np_ratio_after_formation": 1.0,
+        "specific_capacity_mah_per_g": 3850.0,
+        "active_wt_pct": 99.9999,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 0.0001,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 0.534,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 1e-06,
+        "porosity_pct": 1e-06,
+        "foil_material": "Copper",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 4.0,
+        "ocv_curve_v": {
+          "0": 3.2,
+          "10": 3.7249366539758153,
+          "20": 3.739164076390721,
+          "30": 3.754645234006483,
+          "40": 3.773504923887313,
+          "50": 3.807599403381352,
+          "60": 3.8607353778036213,
+          "70": 3.946967615480048,
+          "80": 4.054295427075923,
+          "90": 4.173988145637336,
+          "100": 4.3
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC90-G (Power)",
+      "batpac_id": 32.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC90",
+        "specific_capacity_mah_per_g": 224.7,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -6.5,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.432654684815968,
+          "20": 3.5212423681865634,
+          "30": 3.5985644247654314,
+          "40": 3.655433888575907,
+          "50": 3.7262401012520012,
+          "60": 3.8381714167204257,
+          "70": 3.944552805503928,
+          "80": 4.059762066836253,
+          "90": 4.126798303136296,
+          "100": 4.2499999999999964
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC90-G (Energy)",
+      "batpac_id": 33.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC90",
+        "specific_capacity_mah_per_g": 224.7,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -6.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.432654684815954,
+          "20": 3.5212423681865483,
+          "30": 3.5985644247654287,
+          "40": 3.655433888575909,
+          "50": 3.726240101252003,
+          "60": 3.8381714167204124,
+          "70": 3.9445528055039234,
+          "80": 4.0597620668362575,
+          "90": 4.1267983031362965,
+          "100": 4.249999999999996
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC90-LM* (Energy)",
+      "batpac_id": 34.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "NMC90",
+        "specific_capacity_mah_per_g": 224.7,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -6.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "Lithium Metal",
+        "np_ratio_after_formation": 1.0,
+        "specific_capacity_mah_per_g": 3850.0,
+        "active_wt_pct": 99.9999,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 0.0001,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 0.534,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 1e-06,
+        "porosity_pct": 1e-06,
+        "foil_material": "Copper",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.2,
+          "10": 3.630363381033138,
+          "20": 3.6689745505323232,
+          "30": 3.712847139035073,
+          "40": 3.7626821012972163,
+          "50": 3.8291073749554903,
+          "60": 3.92937182782046,
+          "70": 4.01845129589156,
+          "80": 4.127866916042392,
+          "90": 4.196642686652845,
+          "100": 4.3
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC95-G (Power)",
+      "batpac_id": 35.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC95",
+        "specific_capacity_mah_per_g": 230.0,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.5,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.4112697338134095,
+          "20": 3.50176988898114,
+          "30": 3.5859813059041024,
+          "40": 3.658195135294489,
+          "50": 3.7336296216439857,
+          "60": 3.8407850631085565,
+          "70": 3.937535083406119,
+          "80": 4.0566049727637274,
+          "90": 4.110456455835376,
+          "100": 4.249999999999998
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC95-G (Energy)",
+      "batpac_id": 36.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NMC95",
+        "specific_capacity_mah_per_g": 230.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.0,
+          "10": 3.4112697338134095,
+          "20": 3.50176988898114,
+          "30": 3.5859813059041024,
+          "40": 3.658195135294489,
+          "50": 3.7336296216439857,
+          "60": 3.8407850631085565,
+          "70": 3.937535083406119,
+          "80": 4.0566049727637274,
+          "90": 4.110456455835376,
+          "100": 4.249999999999998
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NMC95-LM* (Energy)",
+      "batpac_id": 37.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "NMC95",
+        "specific_capacity_mah_per_g": 230.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.65,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -7.5,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "Lithium Metal",
+        "np_ratio_after_formation": 1.0,
+        "specific_capacity_mah_per_g": 3850.0,
+        "active_wt_pct": 99.9999,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 0.0001,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 0.534,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 1e-06,
+        "porosity_pct": 1e-06,
+        "foil_material": "Copper",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 4.0,
+        "ocv_curve_v": {
+          "0": 3.2,
+          "10": 3.608034721934466,
+          "20": 3.6478002988651124,
+          "30": 3.6987316284389165,
+          "40": 3.76449815115138,
+          "50": 3.837059630803212,
+          "60": 3.931854693659091,
+          "70": 4.01182849789809,
+          "80": 4.1265715530471745,
+          "90": 4.18026860799864,
+          "100": 4.3
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "50%/50% NMC532/LMO - G",
+      "batpac_id": 38.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "50%/50% NMC532/LMO",
+        "specific_capacity_mah_per_g": 152.85,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.44,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -2.25,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "G",
+        "np_ratio_after_formation": 1.05,
+        "specific_capacity_mah_per_g": 360.4,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 2.24,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 10.0,
+        "porosity_pct": 25.0,
+        "foil_material": "Copper",
+        "foil_thickness_um": 15.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 3.1,
+          "10": 3.6442157412585896,
+          "20": 3.7134802454918945,
+          "30": 3.7587906433227465,
+          "40": 3.7838099708590898,
+          "50": 3.830166685584632,
+          "60": 3.8865757660378852,
+          "70": 3.9611687457420492,
+          "80": 4.0242287065983255,
+          "90": 4.0927142606260425,
+          "100": 4.250000000000001
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LMO-LTO (Power)",
+      "batpac_id": 39.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LMO",
+        "specific_capacity_mah_per_g": 118.6,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.23,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "LTO",
+        "np_ratio_after_formation": 1.02,
+        "specific_capacity_mah_per_g": 164.8,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.4,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 0.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.1,
+          "10": 2.396409186549429,
+          "20": 2.4228860585753287,
+          "30": 2.4365361071597187,
+          "40": 2.4558631112974365,
+          "50": 2.5125901866218605,
+          "60": 2.561868522649577,
+          "70": 2.575469440918461,
+          "80": 2.5845777119066504,
+          "90": 2.6479921759171687,
+          "100": 3.0000000000000044
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "LMO-LTO (Energy)",
+      "batpac_id": 40.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "LMO",
+        "specific_capacity_mah_per_g": 118.6,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.23,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": -3.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "LTO",
+        "np_ratio_after_formation": 1.02,
+        "specific_capacity_mah_per_g": 164.8,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 3.4,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 0.0,
+        "porosity_pct": 27.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 6.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.1,
+          "10": 2.396409186549429,
+          "20": 2.4228860585753287,
+          "30": 2.4365361071597187,
+          "40": 2.4558631112974365,
+          "50": 2.5125901866218605,
+          "60": 2.561868522649577,
+          "70": 2.575469440918461,
+          "80": 2.5845777119066504,
+          "90": 2.6479921759171687,
+          "100": 3.0000000000000044
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "S-LM* (Energy)",
+      "batpac_id": 41.0,
+      "is_uncommercialized_flag": true,
+      "positive_electrode": {
+        "active_material": "S",
+        "specific_capacity_mah_per_g": 1200.0,
+        "active_wt_pct": 75.0,
+        "carbon_wt_pct": 15.0,
+        "binder_wt_pct": 10.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 2.0,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 70.0,
+        "porosity_pct": 40.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "Lithium Metal",
+        "np_ratio_after_formation": 1.5,
+        "specific_capacity_mah_per_g": 3850.0,
+        "active_wt_pct": 99.9999,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 0.0001,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 0.534,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.0,
+        "expansion_at_100_soc_pct": 1e-06,
+        "porosity_pct": 1e-06,
+        "foil_material": "Copper",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 8.328
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 1.6436384762029232,
+          "10": 2.1160030843743565,
+          "20": 2.1284380537294827,
+          "30": 2.126190027582732,
+          "40": 2.131352073410738,
+          "50": 2.134099049193767,
+          "60": 2.144484222917885,
+          "70": 2.1444323786471826,
+          "80": 2.2991714956380016,
+          "90": 2.36485739318002,
+          "100": 2.5094724263088413
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NFM-HC (Power)",
+      "batpac_id": 42.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NFM",
+        "specific_capacity_mah_per_g": 142.0,
+        "active_wt_pct": 94.0,
+        "carbon_wt_pct": 4.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.1,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 0.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "negative_electrode": {
+        "active_material": "HC",
+        "np_ratio_after_formation": 1.2,
+        "specific_capacity_mah_per_g": 280.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 1.6,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 0.0,
+        "porosity_pct": 40.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 20.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 0.0
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.2,
+          "10": 2.543633641337336,
+          "20": 2.726609148815284,
+          "30": 2.809177891456625,
+          "40": 2.9502923274867334,
+          "50": 3.101600696963463,
+          "60": 3.2577002680176794,
+          "70": 3.4099062511473566,
+          "80": 3.544851714615304,
+          "90": 3.690339762054642,
+          "100": 4.0
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    },
+    {
+      "system_id": "NFM-HC (Energy)",
+      "batpac_id": 43.0,
+      "is_uncommercialized_flag": false,
+      "positive_electrode": {
+        "active_material": "NFM",
+        "specific_capacity_mah_per_g": 142.0,
+        "active_wt_pct": 96.0,
+        "carbon_wt_pct": 2.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "NMP",
+        "active_density_g_per_cm3": 4.1,
+        "carbon_density_g_per_cm3": 1.825,
+        "binder_density_g_per_cm3": 1.77,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 0.0,
+        "porosity_pct": 30.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "negative_electrode": {
+        "active_material": "HC",
+        "np_ratio_after_formation": 1.1,
+        "specific_capacity_mah_per_g": 280.0,
+        "active_wt_pct": 98.0,
+        "carbon_wt_pct": 0.0,
+        "binder_wt_pct": 2.0,
+        "solvent": "Water",
+        "active_density_g_per_cm3": 1.6,
+        "carbon_density_g_per_cm3": 1.95,
+        "binder_density_g_per_cm3": 1.1,
+        "solvent_density_g_per_cm3": 1.03,
+        "expansion_at_100_soc_pct": 0.0,
+        "porosity_pct": 35.0,
+        "foil_material": "Aluminum",
+        "foil_thickness_um": 10.0
+      },
+      "separator": {
+        "thickness_um": 15.0,
+        "porosity_pct": 50.0,
+        "density_g_per_cm3": 0.473
+      },
+      "electrolyte": {
+        "density_g_per_cm3": 1.2,
+        "li_concentration_g_per_l": 0.0
+      },
+      "electrochemistry": {
+        "max_charging_current_density_ma_per_cm2": 9.0,
+        "ocv_curve_v": {
+          "0": 2.2,
+          "10": 2.543633641337336,
+          "20": 2.726609148815284,
+          "30": 2.809177891456625,
+          "40": 2.9502923274867343,
+          "50": 3.101600696963464,
+          "60": 3.2577002680176808,
+          "70": 3.4099062511473575,
+          "80": 3.5448517146153056,
+          "90": 3.690339762054645,
+          "100": 4.0
+        },
+        "integral_avg_ocv_10_90_v": null
+      }
+    }
+  ]
+}

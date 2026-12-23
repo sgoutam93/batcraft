@@ -1,0 +1,318 @@
+{
+  "source": "BatPaC 6.0 (2026-04-02) - Tool-CAM Cost",
+  "precursors": [
+    {
+      "row_excel": 12,
+      "name": "Li2CO3",
+      "element": "Li",
+      "purity": "battery grade, 99.5% Li2CO3",
+      "default_cost_usd_per_kg": 10.5,
+      "molar_mass_g_per_mol": 73.9,
+      "atoms_of_element": 2.0,
+      "usd_per_mol_metal": 0.38797500000000007,
+      "usd_per_kg_metal": 55.89612447774097
+    },
+    {
+      "row_excel": 13,
+      "name": "LiOH*H2O",
+      "element": "Li",
+      "purity": "battery grade, 57.0% LiOH",
+      "default_cost_usd_per_kg": 10.5,
+      "molar_mass_g_per_mol": 42.0,
+      "atoms_of_element": 1.0,
+      "usd_per_mol_metal": 0.441,
+      "usd_per_kg_metal": 63.535513614752915
+    },
+    {
+      "row_excel": 14,
+      "name": "NiSO4*6H2O",
+      "element": "Ni",
+      "purity": "battery grade, 22.4 wt.% Ni",
+      "default_cost_usd_per_kg": 4.1,
+      "molar_mass_g_per_mol": 262.9,
+      "atoms_of_element": 1.0,
+      "usd_per_mol_metal": 1.0778899999999998,
+      "usd_per_kg_metal": 18.364756514361066
+    },
+    {
+      "row_excel": 15,
+      "name": "CoSO4*7H2O",
+      "element": "Co",
+      "purity": "battery grade, 20.5 wt.% Co",
+      "default_cost_usd_per_kg": 7.3,
+      "molar_mass_g_per_mol": 281.1,
+      "atoms_of_element": 1.0,
+      "usd_per_mol_metal": 2.0520300000000002,
+      "usd_per_kg_metal": 34.8195923520189
+    },
+    {
+      "row_excel": 16,
+      "name": "MnSO4*H2O",
+      "element": "Mn",
+      "purity": "battery grade, 32.5 wt.% Mn",
+      "default_cost_usd_per_kg": 0.9,
+      "molar_mass_g_per_mol": 169.0,
+      "atoms_of_element": 1.0,
+      "usd_per_mol_metal": 0.15209999999999999,
+      "usd_per_kg_metal": 2.768573015761808
+    },
+    {
+      "row_excel": 17,
+      "name": "MnO2",
+      "element": "Mn",
+      "purity": "77.4 wt% Mn",
+      "default_cost_usd_per_kg": 2.2,
+      "molar_mass_g_per_mol": 70.9,
+      "atoms_of_element": 1.0,
+      "usd_per_mol_metal": 0.15598000000000004,
+      "usd_per_kg_metal": 2.8391980210291057
+    },
+    {
+      "row_excel": 18,
+      "name": "Al2(SO4)3*16H2O",
+      "element": "Al",
+      "purity": "8.6 wt% Al",
+      "default_cost_usd_per_kg": 0.4,
+      "molar_mass_g_per_mol": 630.15,
+      "atoms_of_element": 2.0,
+      "usd_per_mol_metal": 0.12603,
+      "usd_per_kg_metal": 4.670971684416211
+    },
+    {
+      "row_excel": 19,
+      "name": "FePO4*2H2O",
+      "element": "Fe",
+      "purity": "battery grade, 29.9 wt.% Fe",
+      "default_cost_usd_per_kg": 1.8,
+      "molar_mass_g_per_mol": 186.82,
+      "atoms_of_element": 1.0,
+      "usd_per_mol_metal": 0.33627599999999996,
+      "usd_per_kg_metal": 6.021595487510072
+    },
+    {
+      "row_excel": 20,
+      "name": "FeSO4*7H2O",
+      "element": "Fe",
+      "purity": "battery grade",
+      "default_cost_usd_per_kg": 1.2,
+      "molar_mass_g_per_mol": 278.02,
+      "atoms_of_element": 1.0,
+      "usd_per_mol_metal": 0.333624,
+      "usd_per_kg_metal": 5.974106903035186
+    },
+    {
+      "row_excel": 21,
+      "name": "Na2CO3",
+      "element": "Na",
+      "purity": "battery grade",
+      "default_cost_usd_per_kg": 0.5,
+      "molar_mass_g_per_mol": 106.0,
+      "atoms_of_element": 2.0,
+      "usd_per_mol_metal": 0.0265,
+      "usd_per_kg_metal": 1.152686607999993
+    }
+  ],
+  "cathode_active_materials": [
+    {
+      "code": "NMC333",
+      "molar_mass_g_per_mol": 96.40914000000001,
+      "precursor_molar_ratios": {
+        "Li2CO3": 1.05,
+        "NiSO4*6H2O": 0.333,
+        "CoSO4*7H2O": 0.333,
+        "MnSO4*H2O": 0.333
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 15.561661581049266,
+      "expected_margin_usd_per_kg": 0.7780830790524633,
+      "expected_total_cost_usd_per_kg": 23.539744660101732
+    },
+    {
+      "code": "NMC532",
+      "molar_mass_g_per_mol": 96.563,
+      "precursor_molar_ratios": {
+        "Li2CO3": 1.05,
+        "NiSO4*6H2O": 0.5,
+        "CoSO4*7H2O": 0.3,
+        "MnSO4*H2O": 0.2
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 16.49024729969036,
+      "expected_margin_usd_per_kg": 0.8245123649845181,
+      "expected_total_cost_usd_per_kg": 24.514759664674877
+    },
+    {
+      "code": "NMC622",
+      "molar_mass_g_per_mol": 96.94,
+      "precursor_molar_ratios": {
+        "Li2CO3": 1.05,
+        "NiSO4*6H2O": 0.6,
+        "CoSO4*7H2O": 0.2,
+        "MnSO4*H2O": 0.2
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 15.421227047658347,
+      "expected_margin_usd_per_kg": 0.7710613523829174,
+      "expected_total_cost_usd_per_kg": 23.392288400041263
+    },
+    {
+      "code": "NMC811",
+      "molar_mass_g_per_mol": 97.295,
+      "precursor_molar_ratios": {
+        "LiOH*H2O": 1.05,
+        "NiSO4*6H2O": 0.8,
+        "CoSO4*7H2O": 0.1,
+        "MnSO4*H2O": 0.1
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 15.88750706613906,
+      "expected_margin_usd_per_kg": 0.7943753533069531,
+      "expected_total_cost_usd_per_kg": 23.881882419446015
+    },
+    {
+      "code": "NMC90",
+      "molar_mass_g_per_mol": 97.4725,
+      "precursor_molar_ratios": {
+        "LiOH*H2O": 1.05,
+        "NiSO4*6H2O": 0.9,
+        "CoSO4*7H2O": 0.05,
+        "MnSO4*H2O": 0.05
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 15.83377362845931,
+      "expected_margin_usd_per_kg": 0.7916886814229656,
+      "expected_total_cost_usd_per_kg": 23.825462309882276
+    },
+    {
+      "code": "NMC95",
+      "molar_mass_g_per_mol": 97.56125,
+      "precursor_molar_ratios": {
+        "LiOH*H2O": 1.05,
+        "NiSO4*6H2O": 0.95,
+        "CoSO4*7H2O": 0.025,
+        "MnSO4*H2O": 0.025
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 15.806980230368099,
+      "expected_margin_usd_per_kg": 0.790349011518405,
+      "expected_total_cost_usd_per_kg": 23.797329241886505
+    },
+    {
+      "code": "NCA80",
+      "molar_mass_g_per_mol": 96.0965,
+      "precursor_molar_ratios": {
+        "LiOH*H2O": 1.05,
+        "NiSO4*6H2O": 0.8,
+        "CoSO4*7H2O": 0.15,
+        "Al2(SO4)3*16H2O": 0.05
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 17.06064216698839,
+      "expected_margin_usd_per_kg": 0.8530321083494196,
+      "expected_total_cost_usd_per_kg": 25.11367427533781
+    },
+    {
+      "code": "NCA90",
+      "molar_mass_g_per_mol": 97.3525,
+      "precursor_molar_ratios": {
+        "LiOH*H2O": 1.05,
+        "NiSO4*6H2O": 0.9,
+        "CoSO4*7H2O": 0.09,
+        "Al2(SO4)3*16H2O": 0.01
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 16.631252407488248,
+      "expected_margin_usd_per_kg": 0.8315626203744124,
+      "expected_total_cost_usd_per_kg": 24.66281502786266
+    },
+    {
+      "code": "LCO",
+      "molar_mass_g_per_mol": 97.9,
+      "precursor_molar_ratios": {
+        "LiOH*H2O": 1.0,
+        "CoSO4*7H2O": 1.0
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 25.465066394279877,
+      "expected_margin_usd_per_kg": 1.273253319713994,
+      "expected_total_cost_usd_per_kg": 33.93831971399387
+    },
+    {
+      "code": "LNO",
+      "molar_mass_g_per_mol": 97.65,
+      "precursor_molar_ratios": {
+        "LiOH*H2O": 1.0,
+        "NiSO4*6H2O": 1.0
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 15.554429083461338,
+      "expected_margin_usd_per_kg": 0.7777214541730669,
+      "expected_total_cost_usd_per_kg": 23.532150537634404
+    },
+    {
+      "code": "LFP",
+      "molar_mass_g_per_mol": 157.76,
+      "precursor_molar_ratios": {
+        "Li2CO3": 1.0,
+        "FeSO4*7H2O": 1.0
+      },
+      "mfg_class": "LFP",
+      "baseline_mfg_cost_usd_per_kg": 5.0,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 4.574030172413794,
+      "expected_margin_usd_per_kg": 0.22870150862068972,
+      "expected_total_cost_usd_per_kg": 9.802731681034484
+    },
+    {
+      "code": "LMFP80",
+      "molar_mass_g_per_mol": 157.03199999999998,
+      "precursor_molar_ratios": {
+        "Li2CO3": 1.0,
+        "MnSO4*H2O": 0.8,
+        "FeSO4*7H2O": 0.2
+      },
+      "mfg_class": "LMFP",
+      "baseline_mfg_cost_usd_per_kg": 6.0,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 3.670460797799176,
+      "expected_margin_usd_per_kg": 0.1835230398899588,
+      "expected_total_cost_usd_per_kg": 9.853983837689135
+    },
+    {
+      "code": "NFM",
+      "molar_mass_g_per_mol": 115.0,
+      "precursor_molar_ratios": {
+        "NiSO4*6H2O": 0.333,
+        "MnSO4*H2O": 0.333,
+        "FeSO4*7H2O": 0.333,
+        "Na2CO3": 1.0
+      },
+      "mfg_class": "NMC-like",
+      "baseline_mfg_cost_usd_per_kg": 7.2,
+      "margin_and_loss_fraction": 0.05,
+      "expected_material_cost_usd_per_kg": 4.758117060869565,
+      "expected_margin_usd_per_kg": 0.23790585304347825,
+      "expected_total_cost_usd_per_kg": 12.196022913913044
+    }
+  ]
+}
