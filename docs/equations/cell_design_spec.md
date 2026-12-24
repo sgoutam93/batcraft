@@ -99,7 +99,10 @@ All three form factors implement a unified Python `Protocol` (`CellGeometrySolve
   $$Q_{\text{cell}}\;[\text{Ah}] = \frac{A_{\text{pos,coated}} \cdot Q''_{\text{pos}}}{1000}, \qquad E_{\text{cell}}\;[\text{Wh}] = Q_{\text{cell}} \cdot U_{\text{avg}}$$
   where $U_{\text{avg}}$ comes from a pluggable **`VoltageProfile` strategy**:
   - **v1 (Default)**: BatPaC 6.0's **integral average OCV (10%–90% SOC)** (`3.7634 V` for NMC811-G) or user-supplied nominal voltage / full-cell OCV curve.
-  - **Future Extension**: Half-cell OCV reconstruction from cathode and anode curves: $U_{\text{cell}}(x) = U_{\text{pos}}(x_{\text{pos}}(x)) - U_{\text{neg}}(x_{\text{neg}}(x))$, integrated across SOC for total discharge energy $E_{\text{cell}} = \int_{0}^{Q_{\text{cell}}} U_{\text{cell}}(q)\,dq$.
+  - **Future Extension (`TimeSeriesVoltageProfile` & Half-Cell Pairing)**: Accept lab cycler **time-series `(t, I, V)`** data (single-rate or quasi-OCV GITT/C/20) for either full cells or separate cathode/anode half-cells:
+    - Coulomb counting: $q(t) = \int_0^t |I(\tau)|\,d\tau$ (mapping time $\rightarrow$ specific capacity $\text{mAh/g}$ or SOC $x$).
+    - Direct discharge energy integration: $E = \int_0^T V(t)\,|I(t)|\,dt$, yielding effective average voltage $U_{\text{avg}} = E / Q$.
+    - Half-cell reconstruction: align cathode and anode curves by capacity/N/P balancing to compute $U_{\text{cell}}(x) = U_{\text{pos}}(x_{\text{pos}}(x)) - U_{\text{neg}}(x_{\text{neg}}(x))$ and integrate for $E_{\text{cell}}$.
   $$E_m = \frac{E_{\text{cell}}}{m_{\text{cell,total}}}\;\left[\frac{\text{Wh}}{\text{kg}}\right], \qquad E_V = \frac{E_{\text{cell}}}{V_{\text{cell,out}}}\;\left[\frac{\text{Wh}}{\text{L}}\right]$$
 
 ---

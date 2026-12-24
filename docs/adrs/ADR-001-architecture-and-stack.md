@@ -22,7 +22,7 @@ The system must satisfy four competing engineering goals:
    - `batcraft.infrastructure` implements PostgreSQL repositories (`SQLAlchemy 2.0` async + `Alembic`) and caching.
    - `batcraft.api` exposes versioned REST JSON endpoints (`/api/v1/...`) via `FastAPI`.
 2. **Modular Domain Engines (`energy`, `cost`, `optimization`)**:
-   - `domain/energy` accepts purely physical/geometric inputs (and a pluggable `VoltageProfile` / OCV strategy, ready to evolve from BatPaC's tabulated full-cell curve to future **cathode/anode half-cell OCV reconstruction**) and produces an immutable `CellDesignResult`.
+   - `domain/energy` accepts purely physical/geometric inputs (and a pluggable `VoltageProfile` strategy, ready to evolve from BatPaC's tabulated full-cell curve to future **time-series `(t, I, V)` cycler data & cathode/anode half-cell OCV reconstruction**) and produces an immutable `CellDesignResult`.
    - `domain/cost` is an optional downstream pipeline stage consuming `CellDesignResult` + pricing/plant context. If any material price is absent, it returns a structured `CostAssessment` explaining missing inputs rather than raising a fatal error.
    - `domain/optimization` (planned later phase) sits cleanly on top of `domain/energy` and optionally `domain/cost` to run **1–2 parameter target optimization** (e.g., tune electrode thickness/porosity to hit a target Wh/kg or \$/kWh) and **up to 3-parameter parametric sweeps**.
 3. **Generalized $N$-Component Solid Electrode Formulation**:
